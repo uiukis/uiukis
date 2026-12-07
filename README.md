@@ -90,20 +90,13 @@ More: [Semita](https://github.com/uiukis/semita) (community hub to compare LLMs)
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=uiukis&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc&icon_color=24c6dc&include_all_commits=true&count_private=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uiukis&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc&langs_count=8" alt="top languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uiukis&theme=tokyonight" alt="stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uiukis&theme=tokyonight" alt="repos-per-language" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=uiukis&theme=tokyonight" alt="most-commit-language" />
 
 <img src="https://streak-stats.demolab.com?user=uiukis&theme=tokyonight&hide_border=true&background=0f0c29&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" alt="streak" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uiukis&theme=tokyonight" alt="summary" />
-
-</div>
-
-## 🐍 Contribution graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=uiukis&bg_color=0f0c29&color=24c6dc&line=302b63&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%" />
 
 </div>
 
